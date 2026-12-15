@@ -327,6 +327,19 @@
     font-weight: 500; color: var(--accent-strong); margin: 0 0 1.5rem;
   }
   .lede { max-width: var(--measure); font-size: 1.15rem; color: var(--muted); margin: 0; }
+  .essay-link { margin: 2rem 0 0; }
+  .essay-link a {
+    display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 0.35rem 0.9rem;
+    padding: 0.7rem 1.1rem; border: 1px solid var(--border); border-radius: 8px;
+    background: var(--surface); color: var(--text); text-decoration: none;
+    font-family: var(--display); font-weight: 500; font-size: 1.05rem;
+    transition: border-color 0.15s ease, color 0.15s ease;
+  }
+  .essay-link a:hover { border-color: var(--accent); color: var(--accent-strong); }
+  .essay-link .tag {
+    font-family: var(--mono); font-size: 0.8rem; font-weight: 400;
+    letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent);
+  }
 
   /* staged hero entrance after intro */
   body.locked .hero > * { opacity: 0; }
@@ -334,6 +347,7 @@
   body.intro-done .hero > *:nth-child(2) { animation-delay: 0.1s; }
   body.intro-done .hero > *:nth-child(3) { animation-delay: 0.2s; }
   body.intro-done .hero > *:nth-child(4) { animation-delay: 0.3s; }
+  body.intro-done .hero > *:nth-child(5) { animation-delay: 0.4s; }
   @keyframes heroin { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 
   /* ---------- Section headers ---------- */
@@ -574,6 +588,7 @@
       <h1>Christian Colón</h1>
       <p class="role">Enterprise Architect — AI Governance &amp; IT Strategy</p>
       <p class="lede">An enterprise architect who spent fifteen years at New York University connecting technology decisions to the institution they serve — across solution architecture, IT governance, privacy engineering, and product leadership for the platforms behind three degree-granting campuses and 13 global academic sites.</p>
+      <p class="essay-link"><a href="crossing-the-event-horizon/"><span class="tag">Essay</span> Crossing the Event Horizon: How Artificial Intelligence Is Transforming Our Past, Present, and Future</a></p>
     </section>
 
     <section id="about" class="reveal" aria-labelledby="about-h">
