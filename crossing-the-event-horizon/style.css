@@ -352,6 +352,20 @@ body.reading {
 .reading .edition-hero a.btn.primary { background: var(--horizon-amber); border-color: var(--horizon-amber); color: var(--midnight-navy); }
 .reading .edition-hero a.btn.primary:hover { background: #f0ad52; border-color: #f0ad52; color: var(--midnight-navy); }
 .reading main .edition-hero :focus-visible { outline-color: var(--electric-blue); outline-offset: 3px; }
+.edition-hero figure.hero-art figcaption {
+  font: 400 0.8rem/1.4 var(--font-interface); color: var(--ivory-muted);
+  text-align: right; padding: 0.5rem 1.5rem 0;
+}
+.edition-hero .lang-switch { font: 700 0.95rem/1.5 var(--font-interface); letter-spacing: 0.03em; margin: 0 0 0.6rem; }
+.edition-hero .lang-switch + .actions { margin-top: 1.8rem; }
+
+/* the short editions' trailer, at the end of the article */
+.article-end .trailer { margin: 0 0 2.2rem; }
+.article-end .trailer video { border-color: var(--antique-gold); }
+.article-end .trailer .meta { color: var(--muted-blue); }
+.article-end details { margin-top: 0.9rem; border-top: 1px solid #E6DCCB; }
+.article-end summary { cursor: pointer; padding: 0.7rem 0; font-weight: 700; color: var(--deep-link-blue); }
+.article-end details p { font-size: 0.98rem; line-height: 1.55; color: var(--editorial-ink); margin: 0 0 0.8em; }
 .nowrap { white-space: nowrap; }
 .prose ul { margin: 0 0 1.1em; padding-left: 1.3em; }
 .prose li { margin-bottom: 0.6em; }
